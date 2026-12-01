@@ -34,13 +34,23 @@ manifest against the catalog before installing, and pins the install to the cata
 
 ## Plugins
 
-### Type Audit
+The catalog ships nine plugins. None of them use the network. Read-only plugins inspect the
+open project; read-and-write plugins change it, and every write is applied as one batch.
 
-Finds cramped, faint or inconsistent text layers before export. It checks caption size,
-line length, contrast, edge placement and all-caps runs, then summarises the fonts and
-sizes used across the film.
+| Plugin | Category | What it does | Access |
+| --- | --- | --- | --- |
+| **Type Audit** | Text | Finds cramped, faint or inconsistent text layers and summarises the fonts and sizes in use. | Reads |
+| **Case Shift** | Text | Normalises text to title, sentence, upper or lower case, with an optional caption-only scope. | Reads and writes |
+| **Find & Replace** | Text | Previews and replaces a literal phrase across every text layer, with case and whole-word options. | Reads and writes |
+| **Caption Nudge** | Text | Slides a caption group or every text layer by the same number of seconds. | Reads and writes |
+| **Look Pass** | Media | Applies one grade to picture clips, with control over strength and existing looks. | Reads and writes |
+| **Fade Pass** | Media | Adds matching fade-ins and fade-outs to picture, sound or both. | Reads and writes |
+| **Audio Check** | Audio | Reports muted tracks, silent or quiet clips, missing media, source overruns, oversized fades and long silences. | Reads |
+| **Call Sheet** | Workflow | Turns the open cut into a shot list, track sheet, caption summary and asset inventory. | Reads |
+| **Timeline Check** | Utility | Scans every track for gaps, collisions, empty layers, missing media and edge placement. | Reads |
 
-Type Audit reads the open project. It cannot change it and does not use the network.
+Each plugin folder carries the same five files: `plugin.json`, `index.mjs`, `README.md`,
+`LICENSE` and `icon.svg`.
 
 ## Adding a plugin
 

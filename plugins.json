@@ -17,7 +17,174 @@
       "readme": "plugins/mintdit.type-audit/README.md",
       "icon": "plugins/mintdit.type-audit/icon.svg",
       "screenshots": [],
-      "permissions": ["project.read"]
+      "permissions": [
+        "project.read"
+      ]
+    },
+    {
+      "id": "mintdit.case-shift",
+      "name": "Case Shift",
+      "version": "1.0.0",
+      "description": "Normalise every text layer to title case, sentence case, upper case or lower case.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.case-shift/LICENSE",
+      "category": "text",
+      "path": "plugins/mintdit.case-shift",
+      "readme": "plugins/mintdit.case-shift/README.md",
+      "icon": "plugins/mintdit.case-shift/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read",
+        "project.write"
+      ]
+    },
+    {
+      "id": "mintdit.find-replace",
+      "name": "Find & Replace",
+      "version": "1.0.0",
+      "description": "Preview and replace literal phrases across every text layer in the film.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.find-replace/LICENSE",
+      "category": "text",
+      "path": "plugins/mintdit.find-replace",
+      "readme": "plugins/mintdit.find-replace/README.md",
+      "icon": "plugins/mintdit.find-replace/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read",
+        "project.write"
+      ]
+    },
+    {
+      "id": "mintdit.caption-nudge",
+      "name": "Caption Nudge",
+      "version": "1.0.0",
+      "description": "Slide text and caption clips together to fix timing against the picture or sound.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.caption-nudge/LICENSE",
+      "category": "text",
+      "path": "plugins/mintdit.caption-nudge",
+      "readme": "plugins/mintdit.caption-nudge/README.md",
+      "icon": "plugins/mintdit.caption-nudge/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read",
+        "project.write"
+      ]
+    },
+    {
+      "id": "mintdit.look-pass",
+      "name": "Look Pass",
+      "version": "1.0.0",
+      "description": "Apply one grade to the picture, with control over strength and existing looks.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.look-pass/LICENSE",
+      "category": "media",
+      "path": "plugins/mintdit.look-pass",
+      "readme": "plugins/mintdit.look-pass/README.md",
+      "icon": "plugins/mintdit.look-pass/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read",
+        "project.write"
+      ]
+    },
+    {
+      "id": "mintdit.fade-pass",
+      "name": "Fade Pass",
+      "version": "1.0.0",
+      "description": "Add matching fade-ins and fade-outs to picture, sound or both.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.fade-pass/LICENSE",
+      "category": "media",
+      "path": "plugins/mintdit.fade-pass",
+      "readme": "plugins/mintdit.fade-pass/README.md",
+      "icon": "plugins/mintdit.fade-pass/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read",
+        "project.write"
+      ]
+    },
+    {
+      "id": "mintdit.audio-check",
+      "name": "Audio Check",
+      "version": "1.0.0",
+      "description": "Review sound tracks for silence, low levels, missing media and source overruns.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.audio-check/LICENSE",
+      "category": "audio",
+      "path": "plugins/mintdit.audio-check",
+      "readme": "plugins/mintdit.audio-check/README.md",
+      "icon": "plugins/mintdit.audio-check/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read"
+      ]
+    },
+    {
+      "id": "mintdit.call-sheet",
+      "name": "Call Sheet",
+      "version": "1.0.0",
+      "description": "Turn the open cut into a readable shot list, track sheet and asset inventory.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.call-sheet/LICENSE",
+      "category": "workflow",
+      "path": "plugins/mintdit.call-sheet",
+      "readme": "plugins/mintdit.call-sheet/README.md",
+      "icon": "plugins/mintdit.call-sheet/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read"
+      ]
+    },
+    {
+      "id": "mintdit.timeline-check",
+      "name": "Timeline Check",
+      "version": "1.0.0",
+      "description": "Scan the cut for gaps, collisions, missing media and clips that drift off the canvas.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.timeline-check/LICENSE",
+      "category": "utility",
+      "path": "plugins/mintdit.timeline-check",
+      "readme": "plugins/mintdit.timeline-check/README.md",
+      "icon": "plugins/mintdit.timeline-check/icon.svg",
+      "screenshots": [],
+      "permissions": [
+        "project.read"
+      ]
     }
   ]
 }
