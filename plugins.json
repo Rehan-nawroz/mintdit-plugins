@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "mintdit.type-audit",
+      "name": "Type Audit",
+      "version": "1.0.0",
+      "description": "Find cramped, faint or inconsistent text layers before you export.",
+      "publisher": {
+        "name": "Mintdit",
+        "github": "Rehan-nawroz"
+      },
+      "license": "MIT",
+      "licensePath": "plugins/mintdit.type-audit/LICENSE",
+      "category": "text",
+      "path": "plugins/mintdit.type-audit",
+      "readme": "plugins/mintdit.type-audit/README.md",
+      "icon": "plugins/mintdit.type-audit/icon.svg",
+      "screenshots": [],
+      "permissions": ["project.read"]
+    }
+  ]
+}
