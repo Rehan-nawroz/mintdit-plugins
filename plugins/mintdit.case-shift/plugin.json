@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.case-shift",
+  "name": "Case Shift",
+  "version": "1.0.0",
+  "description": "Normalise every text layer to title case, sentence case, upper case or lower case.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "text",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read",
+    "project.write"
+  ],
+  "actions": [
+    {
+      "id": "shift-case",
+      "title": "Shift text case",
+      "description": "Rewrites the words in text layers using the case you choose, while leaving font, size, colour, placement and timing alone.",
+      "handler": "shiftCase",
+      "effects": [
+        "read",
+        "write"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 15000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "title": "Case",
+            "description": "Title case capitalises important words. Sentence case capitalises the first word after a full stop.",
+            "enum": [
+              "title",
+              "sentence",
+              "upper",
+              "lower"
+            ],
+            "default": "title"
+          },
+          "scope": {
+            "type": "string",
+            "title": "Layers",
+            "description": "Apply to every text layer, or only to clips on caption tracks.",
+            "enum": [
+              "all",
+              "captions"
+            ],
+            "default": "all"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

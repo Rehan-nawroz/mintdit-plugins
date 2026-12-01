@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.look-pass",
+  "name": "Look Pass",
+  "version": "1.0.0",
+  "description": "Apply one grade to the picture, with control over strength and existing looks.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "media",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read",
+    "project.write"
+  ],
+  "actions": [
+    {
+      "id": "apply-look",
+      "title": "Apply a look",
+      "description": "Sets the grade and strength on every picture clip, or only on clips that have no look yet.",
+      "handler": "applyLook",
+      "effects": [
+        "read",
+        "write"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 15000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "look": {
+            "type": "string",
+            "title": "Look",
+            "description": "The grade to apply. None clears the look.",
+            "enum": [
+              "warm",
+              "cool",
+              "mono",
+              "vintage",
+              "cinematic",
+              "vivid",
+              "none"
+            ],
+            "default": "cinematic"
+          },
+          "strength": {
+            "type": "number",
+            "title": "Strength",
+            "description": "How much of the look to mix in.",
+            "minimum": 0.05,
+            "maximum": 1,
+            "default": 1
+          },
+          "scope": {
+            "type": "string",
+            "title": "Clips",
+            "description": "Protect clips that already have a look, or overwrite every picture clip.",
+            "enum": [
+              "unstyled",
+              "all"
+            ],
+            "default": "unstyled"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

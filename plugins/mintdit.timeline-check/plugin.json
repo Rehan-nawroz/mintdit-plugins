@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.timeline-check",
+  "name": "Timeline Check",
+  "version": "1.0.0",
+  "description": "Scan the cut for gaps, collisions, missing media and clips that drift off the canvas.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "utility",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read"
+  ],
+  "actions": [
+    {
+      "id": "check-timeline",
+      "title": "Check the timeline",
+      "description": "Reads the whole cut and reports missing assets, overlaps, empty clips, long gaps, fade mistakes and layers placed too close to the edge.",
+      "handler": "checkTimeline",
+      "effects": [
+        "read"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 10000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "gapSeconds": {
+            "type": "number",
+            "title": "Gap threshold (seconds)",
+            "description": "Report picture or sound gaps at least this long. Caption gaps are ignored.",
+            "minimum": 0.25,
+            "maximum": 60,
+            "default": 2
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

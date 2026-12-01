@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.fade-pass",
+  "name": "Fade Pass",
+  "version": "1.0.0",
+  "description": "Add matching fade-ins and fade-outs to picture, sound or both.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "media",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read",
+    "project.write"
+  ],
+  "actions": [
+    {
+      "id": "add-fades",
+      "title": "Add fades",
+      "description": "Sets a fade-in and fade-out on clips, capped at half the clip length, and can protect clips that already fade.",
+      "handler": "addFades",
+      "effects": [
+        "read",
+        "write"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 15000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "seconds": {
+            "type": "number",
+            "title": "Fade length (seconds)",
+            "description": "Long clips fade for this long. Short clips are capped at half their duration.",
+            "minimum": 0.1,
+            "maximum": 10,
+            "default": 0.5
+          },
+          "scope": {
+            "type": "string",
+            "title": "Tracks",
+            "description": "Picture, sound, or both.",
+            "enum": [
+              "both",
+              "video",
+              "audio"
+            ],
+            "default": "both"
+          },
+          "replaceExisting": {
+            "type": "boolean",
+            "title": "Replace existing fades",
+            "description": "When off, clips that already fade in or out are left alone.",
+            "default": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

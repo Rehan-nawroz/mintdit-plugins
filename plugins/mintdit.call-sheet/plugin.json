@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.call-sheet",
+  "name": "Call Sheet",
+  "version": "1.0.0",
+  "description": "Turn the open cut into a readable shot list, track sheet and asset inventory.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "workflow",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read"
+  ],
+  "actions": [
+    {
+      "id": "build-call-sheet",
+      "title": "Build a call sheet",
+      "description": "Summarises the film, lists picture clips in timeline order with their sources and grades, and inventories every asset and used or unused.",
+      "handler": "buildCallSheet",
+      "effects": [
+        "read"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 10000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "shotLimit": {
+            "type": "integer",
+            "title": "Shot limit",
+            "description": "How many picture clips to list. The total is always reported.",
+            "minimum": 1,
+            "maximum": 200,
+            "default": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

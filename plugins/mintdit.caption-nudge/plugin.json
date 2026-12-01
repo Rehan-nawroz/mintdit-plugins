@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.caption-nudge",
+  "name": "Caption Nudge",
+  "version": "1.0.0",
+  "description": "Slide text and caption clips together to fix timing against the picture or sound.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "text",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read",
+    "project.write"
+  ],
+  "actions": [
+    {
+      "id": "nudge-captions",
+      "title": "Nudge text timing",
+      "description": "Moves every selected text or caption clip by the same number of seconds, keeping their spacing intact.",
+      "handler": "nudgeCaptions",
+      "effects": [
+        "read",
+        "write"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 15000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "seconds": {
+            "type": "number",
+            "title": "Shift (seconds)",
+            "description": "Positive moves later, negative moves earlier.",
+            "minimum": -30,
+            "maximum": 30,
+            "default": 0.5
+          },
+          "scope": {
+            "type": "string",
+            "title": "Layers",
+            "description": "Caption tracks only, or every layer that contains text.",
+            "enum": [
+              "captions",
+              "all-text"
+            ],
+            "default": "captions"
+          },
+          "track": {
+            "type": "string",
+            "title": "Track name or id",
+            "description": "Optional. Leave blank for every matching track.",
+            "maxLength": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

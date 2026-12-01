@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.audio-check",
+  "name": "Audio Check",
+  "version": "1.0.0",
+  "description": "Review sound tracks for silence, low levels, missing media and source overruns.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "audio",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read"
+  ],
+  "actions": [
+    {
+      "id": "check-audio",
+      "title": "Check the sound",
+      "description": "Reads every audio track and reports muted tracks, silent or quiet clips, missing assets, source overruns, oversized fades and long silences.",
+      "handler": "checkAudio",
+      "effects": [
+        "read"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 10000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "minVolume": {
+            "type": "number",
+            "title": "Low level threshold",
+            "description": "Clips quieter than this are reported.",
+            "minimum": 0,
+            "maximum": 1,
+            "default": 0.25
+          },
+          "gapSeconds": {
+            "type": "number",
+            "title": "Silence threshold (seconds)",
+            "description": "Gaps between audio clips at least this long are reported.",
+            "minimum": 0.5,
+            "maximum": 60,
+            "default": 5
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

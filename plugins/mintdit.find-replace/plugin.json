@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.find-replace",
+  "name": "Find & Replace",
+  "version": "1.0.0",
+  "description": "Preview and replace literal phrases across every text layer in the film.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "text",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read",
+    "project.write"
+  ],
+  "actions": [
+    {
+      "id": "preview-replacements",
+      "title": "Preview replacements",
+      "description": "Counts matches and shows the changed text without writing anything to the project.",
+      "handler": "previewReplacements",
+      "effects": [
+        "read"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 10000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Find",
+            "description": "The literal phrase to look for.",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "replacement": {
+            "type": "string",
+            "title": "Replace with",
+            "description": "Leave blank to preview deletion.",
+            "maxLength": 500
+          },
+          "matchCase": {
+            "type": "boolean",
+            "title": "Match case",
+            "default": false
+          },
+          "wholeWord": {
+            "type": "boolean",
+            "title": "Whole words only",
+            "default": false
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "replace-text",
+      "title": "Replace in text",
+      "description": "Replaces every literal match across text layers. An empty replacement removes the match.",
+      "handler": "replaceText",
+      "effects": [
+        "read",
+        "write"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 15000,
+      "input": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Find",
+            "description": "The literal phrase to look for.",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "replacement": {
+            "type": "string",
+            "title": "Replace with",
+            "description": "Leave blank to remove every match.",
+            "maxLength": 500
+          },
+          "matchCase": {
+            "type": "boolean",
+            "title": "Match case",
+            "default": false
+          },
+          "wholeWord": {
+            "type": "boolean",
+            "title": "Whole words only",
+            "default": false
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

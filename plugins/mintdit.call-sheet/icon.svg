@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Call Sheet">
+  <rect width="64" height="64" rx="14" fill="#1B1A1D"/>
+  <path d="M17 11h22l9 9v33H17z" fill="#F4EEF1"/>
+  <path d="M39 11v9h9" fill="#E9A0B4"/>
+  <rect x="23" y="27" width="20" height="3.5" rx="1.75" fill="#1B1A1D"/>
+  <rect x="23" y="35" width="15" height="3.5" rx="1.75" fill="#82777D"/>
+  <rect x="23" y="43" width="18" height="3.5" rx="1.75" fill="#82777D"/>
+  <circle cx="48" cy="49" r="8" fill="#E9A0B4"/>
+  <path d="M44.5 49l2.5 2.5 5-5.5" fill="none" stroke="#1B1A1D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
