@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "mintdit.type-audit",
+  "name": "Type Audit",
+  "version": "1.0.0",
+  "description": "Find cramped, faint or inconsistent text layers before you export.",
+  "author": {
+    "name": "Mintdit",
+    "url": "https://github.com/Rehan-nawroz"
+  },
+  "homepage": "https://github.com/Rehan-nawroz/mintdit-plugins",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "category": "text",
+  "main": "index.mjs",
+  "permissions": [
+    "project.read"
+  ],
+  "actions": [
+    {
+      "id": "audit-typography",
+      "title": "Audit text layers",
+      "description": "Reads every caption and reports sizing, contrast, line length and placement problems.",
+      "handler": "auditTypography",
+      "effects": [
+        "read"
+      ],
+      "permissions": [],
+      "scope": "project",
+      "timeoutMs": 10000,
+      "input": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}
